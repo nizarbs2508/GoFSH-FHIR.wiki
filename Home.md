@@ -2,7 +2,7 @@
 
 [Installation](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Installation)
 
-[API]()
+[API](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/API)
 
 [Exécution de GoFSH]()
 
