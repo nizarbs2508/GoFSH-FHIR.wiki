@@ -8,4 +8,4 @@
 
 [Exemple GoFSH avec FHIR](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Exemple-GoFSH-avec-FHIR)
 
-[Conclusion]()
+[Conclusion](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Conclusion)
