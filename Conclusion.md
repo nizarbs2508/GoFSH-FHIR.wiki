@@ -1,0 +1,1 @@
+Le projet GoFSH-FHIR est comité sur GitHub à l’adresse suivante : <https://github.com/nizarbs2508/GoFSH-FHIR>. Clonez l’exemple (<https://github.com/nizarbs2508/GoFSH-FHIR.git>), exécutez le et amusez vous à faire des modifications et voir les résultats.
