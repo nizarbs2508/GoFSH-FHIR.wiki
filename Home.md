@@ -1,6 +1,6 @@
 [Introduction](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Introduction)
 
-[Installation]()
+[Installation](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Installation)
 
 [API]()
 
