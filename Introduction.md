@@ -1,0 +1,5 @@
+Dans ce document nous faisons la présentation de l’outil « GoFSH » qui transforme les artefacts FHIR en définitions FSH.
+
+À l'aide de « GoFSH », on peut transformer automatiquement un guide de mise en œuvre FHIR existant en un projet FSH.
+
+Si on démarre un projet à partir de rien, il faut consulter le document « FHIR\_WITH\_SUSHI » pour l’initialisation d'un projet SUSHI.
