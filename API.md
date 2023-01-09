@@ -6,25 +6,38 @@ GoFSH expose une fonction «fhirToFsh» qui peut être utilisée pour convertir 
 |fhirToFsh**(**fhir**[,** options**])**|
 | :- |
 ##
-## Paramètres
+## Paramètres  
+  
 **fhir-** Un tableau de ressources FHIR, représentées sous forme de chaînes ou de JSON. 
-
+  
 **options-** Un objet qui peut avoir n'importe quelle combinaison des attributs suivants : 
 
-- **dependencies-** Un tableau de chaînes utilisé pour spécifier les dépendances requises pour le traitement du FHIR. Les dépendances doivent utiliser le format : <packageId>@<version>(exemple : <hl7.fhir.us.core@3.0.1>). 
-- **logLevel-** Une chaîne qui spécifie le niveau de journalisation à utiliser lors du traitement de FHIR. Les options sont **silent**, **debug**, **info**, **warn** et **error**. 
+- **dependencies-** Un tableau de chaînes utilisé pour spécifier les dépendances requises pour le traitement du FHIR. Les dépendances doivent utiliser le format : <packageId>@<version>(exemple : <hl7.fhir.us.core@3.0.1>).  
+  
+- **logLevel-** Une chaîne qui spécifie le niveau de journalisation à utiliser lors du traitement de FHIR. Les options sont **silent**, **debug**, **info**, **warn** et **error**.   
+  
 - **style-** Une chaîne représentant le style de la sortie renvoyée. Les options sont : 
+  
 - **string-** Le FSH généré sera retourné en une seule chaîne. C'est la valeur par défaut. 
+  
 - **map-** Le FSH généré sera renvoyé sous forme d'objet. Les attributs de l'objet sont : 
+  
 1. **aliases-** Une chaîne contenant toutes les **Alias** définitions. 
+  
 1. **profiles-** Une **Map** contenant toutes les **Profile** définitions sous forme de valeurs. 
+  
 1. **extensions-** Une **Map** contenant toutes les **Extension** définitions sous forme de valeurs. 
+  
 1. **codeSystems-** Une **Map** contenant toutes les **CodeSystem** définitions sous forme de valeurs. 
+  
 1. **valueSets-** Une **Map** contenant toutes les **ValueSet** définitions sous forme de valeurs. 
+  
 1. **instances-** Une **Map** contenant toutes les **Instance** définitions sous forme de valeurs. 
+  
 1. **invariants-** Une **Map** contenant toutes les **Invariant** définitions sous forme de valeurs. 
+  
 1. **mappings-** Une **Map** contenant toutes les **Mapping** définitions sous forme de valeurs.
-
+  
 Pour chaque **Map**, les clés sont le nom de la définition FSH. Par exemple, si la définition était :
 
 |<p>Profile: MyPatient</p><p>Parent: Patient</p>|
