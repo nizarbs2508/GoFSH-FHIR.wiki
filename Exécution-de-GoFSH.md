@@ -58,8 +58,9 @@ GoFSH prend en entrée les définitions de structure FHIR et d'autres définitio
 GoFSH exige que ces fichiers soient JSON. Chaque fichier JSON contenu dans le répertoire d'entrée, ou ses sous-répertoires, sera traité par GoFSH en FSH. 
   
 GoFSH ne nécessite aucune configuration, mais si les artefacts FHIR d'entrée dépendent d'artefacts FHIR non contenus dans FHIR R4, ces dépendances doivent être spécifiées avec l' **-d** indicateur. Par exemple, le profil **mcode-cancer-patient** du **mCODE Implementation** Guide est dérivé du profil 
+**us-core-patient** du **US Core Implementation Guide**.   
   
-**us-core-patient** du **US Core Implementation Guide** . Si nous souhaitons utiliser GoFSH pour convertir le profil **mcode-cancer-patient** en FSH, nous devons spécifier US Core comme dépendance :
+Si nous souhaitons utiliser GoFSH pour convertir le profil **mcode-cancer-patient** en FSH, nous devons spécifier US Core comme dépendance :
 
 |$ gofsh ./mcode-definitions -d <hl7.fhir.us.core@3.1.0>|
 | :- |
