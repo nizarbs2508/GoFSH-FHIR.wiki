@@ -46,3 +46,7 @@ Pour revenir à une version précédente de GoFSH, on exécute :
 où la {version} est remplacée par la version « MAJOR.MINOR.PATCH » souhaitée (par exemple,
 
 npm install -g <gofsh@1.5.0>).
+
+
+[![precedent.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Indtroduction)
+[![suivant.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/API)
