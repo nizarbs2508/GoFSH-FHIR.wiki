@@ -30,3 +30,7 @@ La commande est la suivante va exécuter SUSHI sur la sortie de GoFSH et va gén
 
 |$ gofsh . -f|
 | :- |
+
+
+[![precedent.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Ex%C3%A9cution-de-GoFSH)
+[![suivant.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Conclusion)
