@@ -51,3 +51,7 @@ Une fois **gofsh** installée en tant que dépendance de notre projet, nous pouv
 
 |<p>**import** **{** gofshClient **}** from 'gofsh'**;**</p><p></p><p>*// Example basic usage*</p><p>gofshClient</p><p>`  `**.**fhirToFsh**([**'{ Your FHIR here }'**])**</p><p>`  `**.**then**((**results**)** **=>** **{**</p><p>`    `*// handle results*</p><p>`  `**})**</p><p>`  `**.catch((**err**)** **=>** **{**</p><p>`    `*// handle thrown errors*</p><p>`  `**});**</p><p></p><p>*// Example usage with options*</p><p>gofshClient</p><p>`  `**.**fhirToFsh**([**'{ Your FHIR here }'**],** **{**</p><p>`    `dependencies**:** **[**"hl7.fhir.us.mcode@1.0.0"**],**</p><p>`    `style**:** "map"**,**</p><p>`    `logLevel**:** "silent"**,**</p><p>`  `**})**</p><p>`  `**.**then**((**results**)** **=>** **{**</p><p>`    `*// handle results*</p><p>`  `**})**</p><p>`  `**.catch((**err**)** **=>** **{**</p><p>`    `*// handle thrown errors*</p><p>`  `**});**</p>|
 | :- |
+
+
+[![precedent.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Installation)
+[![suivant.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Ex%C3%A9cution-de-GoFSH)
