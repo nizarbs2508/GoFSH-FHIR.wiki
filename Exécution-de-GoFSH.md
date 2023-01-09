@@ -35,9 +35,11 @@ Lorsque cet indicateur est présent, après l'exécution de GoFSH, SUSHI s'exéc
   
 Si l'indicateur **--installed-sushi** est défini, ce processus utilisera la version de SUSHI que nous avons globalement installée. Sinon, GoFSH utilisera sa propre version intégrée de SUSHI (qui peut ne pas être la dernière version disponible).
   
-###--indent : Lorsque l' option **--indent** est spécifiée, la sortie FSH tirera parti des règles d'indentation, le cas échéant. Cela amènera également les **CodeSystem** définitions à utiliser l'indentation dans les codes hiérarchiques , les **Concept** désignations et **Concept** les propriétés, le cas échéant.
+###
+--indent : Lorsque l' option **--indent** est spécifiée, la sortie FSH tirera parti des règles d'indentation, le cas échéant. Cela amènera également les **CodeSystem** définitions à utiliser l'indentation dans les codes hiérarchiques , les **Concept** désignations et **Concept** les propriétés, le cas échéant.
   
-###--meta-profile
+###
+--meta-profile
 
 L'option **--meta-profile** peut être utilisée pour contrôler la manière dont les valeurs de **meta.profile** présentent dans les instances FHIR sont appliquées au mot clé **-InstanceOf** dans FSH.   
   
