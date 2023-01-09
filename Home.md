@@ -11,4 +11,4 @@
 [Conclusion](https://github.com/nizarbs2508/GoFSH-FHIR/wiki/Conclusion)
 
 
-[![suivant.png](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GitHub)
+[![suivant.png](https://github.com/nizarbs2508/GoFSH-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki/GitHub)
