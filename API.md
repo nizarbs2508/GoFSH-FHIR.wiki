@@ -1,8 +1,6 @@
-Cette section décrit les instructions d'utilisation de l'API de GoFSH dans un projet 
+Cette section décrit les instructions d'utilisation de l'API de GoFSH dans un projet «JavaScript (JS)/TypeScript(TS)»
 
-« JavaScript (JS)/TypeScript(TS) »
-
-GoFSH expose une fonction « fhirToFsh » qui peut être utilisée pour convertir FHIR en FSH.
+GoFSH expose une fonction «fhirToFsh» qui peut être utilisée pour convertir FHIR en FSH.
 ## Syntaxe
 
 |fhirToFsh**(**fhir**[,** options**])**|
