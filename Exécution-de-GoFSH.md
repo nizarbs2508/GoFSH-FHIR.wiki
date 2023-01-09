@@ -65,9 +65,13 @@ GoFSH ne nécessite aucune configuration, mais si les artefacts FHIR d'entrée d
 | :- |
   
 ## Sorties GoFSH
-GoFSH remplit un répertoire de sortie, appelé **gofsh** par défaut. Ce répertoire contiendra un répertoire **input/fsh**. Le répertoire **input/fsh** contiendra plusieurs fichiers **.fsh** organisés selon le **file-per-definition** style décrit ci- dessus . De plus, le répertoire **input/fsh** contiendra un fichier **index.txt** qui décrit quel fichier contient chaque définition.   
+GoFSH remplit un répertoire de sortie, appelé **gofsh** par défaut. Ce répertoire contiendra un répertoire **input/fsh**. Le répertoire **input/fsh** contiendra plusieurs fichiers **.fsh** organisés selon le **file-per-definition** style décrit ci- dessus.   
   
-Le répertoire **gofsh** contiendra également un fichier **sushi-config.yaml**. Si l'entrée de **GoFSH** inclut une ressource ImplementationGuide, elle est utilisée pour générer la configuration. Sinon, la configuration est générée en déduisant des valeurs à partir de l'entrée, ou en utilisant des valeurs par défaut raisonnables si aucune valeur ne peut être déduite.   
+De plus, le répertoire **input/fsh** contiendra un fichier **index.txt** qui décrit quel fichier contient chaque définition.     
+  
+Le répertoire **gofsh** contiendra également un fichier **sushi-config.yaml**.   
+  
+Si l'entrée de **GoFSH** inclut une ressource ImplementationGuide, elle est utilisée pour générer la configuration. Sinon, la configuration est générée en déduisant des valeurs à partir de l'entrée, ou en utilisant des valeurs par défaut raisonnables si aucune valeur ne peut être déduite.   
   
 Ces définitions et configuration sont prêtes à être utilisées avec **SUSHI**, tout ce que nous avons à faire est de lancer SUSHI.
 
