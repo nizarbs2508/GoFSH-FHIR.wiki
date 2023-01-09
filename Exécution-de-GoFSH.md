@@ -18,7 +18,7 @@ Example usage:
 |gofsh /path/to/my/ig --alias-file /different/path/to/aliases.fsh|
 | :- |
 
-**--style**
+**--style**  
 
 L' **style** option a quatre valeurs : 
 
@@ -30,7 +30,7 @@ L' **style** option a quatre valeurs :
   
 - **single-file**: Toutes les définitions sont écrites dans un seul fichier.
 ###
-**--fshing-trip** 
+**--fshing-trip**   
 Il faut utiliser cet indicateur si on souhaite s’assurer que GoFSH ne manque rien, en faisant un aller-retour de FHIR à FSH et vise versa.  
   
 Lorsque cet indicateur est présent, après l'exécution de GoFSH, SUSHI s'exécutera sur la sortie de GoFSH. La sortie de SUSHI sera ensuite comparée à l'entrée d'origine de GoFSH (FHIR est comparé à FHIR), et une visualisation des différences entre l'entrée d'origine et la sortie SUSHI sera créée dans **<output-folder>/fshing-trip-comparison.html**.   
@@ -38,11 +38,11 @@ Lorsque cet indicateur est présent, après l'exécution de GoFSH, SUSHI s'exéc
 Si l'indicateur **--installed-sushi** est défini, ce processus utilisera la version de SUSHI que nous avons globalement installée. Sinon, GoFSH utilisera sa propre version intégrée de SUSHI (qui peut ne pas être la dernière version disponible).
   
 ###
-**--indent** 
+**--indent**    
 Lorsque l' option **--indent** est spécifiée, la sortie FSH tirera parti des règles d'indentation, le cas échéant. Cela amènera également les **CodeSystem** définitions à utiliser l'indentation dans les codes hiérarchiques , les **Concept** désignations et **Concept** les propriétés, le cas échéant.
   
 ###
-**--meta-profile**
+**--meta-profile**  
 
 L'option **--meta-profile** peut être utilisée pour contrôler la manière dont les valeurs de **meta.profile** présentent dans les instances FHIR sont appliquées au mot clé **-InstanceOf** dans FSH.   
   
